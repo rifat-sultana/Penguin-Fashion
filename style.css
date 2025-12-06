@@ -1,0 +1,25 @@
+* {
+  font-family: "poppins";
+}
+
+h1,
+h2,
+h3 { 
+  font-family:"bebas neue"; 
+}
+
+
+.container {
+  max-width: 1280px;
+  margin:auto
+}
+
+
+.button-linearGradient {
+  background: linear-gradient(90deg, #FABE4C 0%, #363958 100%);
+}
+
+.women-jackets img{
+  width: 293px;
+  height : 293px;
+}
